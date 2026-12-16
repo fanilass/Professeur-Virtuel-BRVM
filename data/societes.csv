@@ -1,0 +1,9 @@
+symbole,nom,secteur,type,prix_initial,dividende,bpa,volatilite,nature
+DEMO-BQ,Banque Baobab (fictive),Services financiers,Action,6500,390,720,0.012,FICTIF
+DEMO-TEL,Télécom Sahel (fictive),Télécommunications,Action,12000,840,1100,0.010,FICTIF
+DEMO-AGR,Agro Lagune (fictive),Consommation de base,Action,4200,250,480,0.022,FICTIF
+DEMO-DIS,Distrib Golfe (fictive),Consommation discrétionnaire,Action,2300,90,150,0.025,FICTIF
+DEMO-ENE,Énergie Niger-Fleuve (fictive),Énergie,Action,1800,110,160,0.018,FICTIF
+DEMO-IND,Ciments du Littoral (fictive),Industriels,Action,8900,450,900,0.015,FICTIF
+DEMO-EAU,Eaux Unies (fictive),Services publics,Action,5400,330,500,0.009,FICTIF
+DEMO-OBL,Emprunt fictif 6% 2031,Obligations,Obligation,10000,600,0,0.002,FICTIF

@@ -1,0 +1,1249 @@
+[
+ {
+  "id": "M1L01",
+  "module": 1,
+  "titre": "Qu'est-ce que la bourse ?",
+  "simple": "La bourse est un **marché organisé** où l'on achète et vend des titres financiers, surtout des **actions** (parts d'entreprise) et des **obligations** (prêts). Au lieu d'y vendre du riz ou des tissus, on y échange des morceaux d'entreprises et des dettes.",
+  "intermediaire": "Elle remplit deux fonctions : **financer** les entreprises et les États, et permettre aux investisseurs de **revendre** leurs titres. Les règles sont publiques et les prix résultent de la confrontation des offres et des demandes.",
+  "avance": "La bourse réduit les coûts de recherche et de transaction, produit un prix observable (découverte des prix) et transforme une ressource longue (le capital de l'entreprise) en actif potentiellement liquide pour le porteur.",
+  "exemple": "Awa achète 10 actions à 5 000 FCFA : elle investit 50 000 FCFA et détient une petite part de la société.",
+  "image": "🏪 Comme un grand marché : des vendeurs, des acheteurs, des prix affichés et des règles communes.",
+  "schema": "digraph{rankdir=LR; \"Épargnants\" -> \"Bourse\" -> \"Entreprises et États\"}",
+  "question": {
+   "enonce": "Que s'échange-t-il principalement en bourse ?",
+   "choix": [
+    "Des titres financiers",
+    "Des produits agricoles de détail",
+    "Des devises au guichet"
+   ],
+   "reponse": 0,
+   "explication": "On y négocie des valeurs mobilières : actions et obligations."
+  }
+ },
+ {
+  "id": "M1L02",
+  "module": 1,
+  "titre": "Pourquoi les entreprises vont-elles en bourse ?",
+  "simple": "Pour **trouver de l'argent** afin de grandir : construire une usine, ouvrir des agences, acheter des machines. Elles vendent une partie de leur capital au public, ou empruntent en émettant des obligations.",
+  "intermediaire": "La cotation apporte aussi de la **notoriété** et permet aux fondateurs de céder une partie de leurs titres. En contrepartie, l'entreprise doit publier ses comptes et informer le marché.",
+  "avance": "L'arbitrage porte sur le coût du capital : fonds propres sans échéance mais dilutifs, contre dette moins chère mais avec service obligatoire et risque de défaut.",
+  "exemple": "Une société fictive a besoin de 2 milliards FCFA. Elle émet 200 000 actions à 10 000 FCFA.",
+  "image": "🏗️ Comme un commerçant qui fait entrer des associés pour ouvrir une deuxième boutique.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"Entreprise cotée\" -> \"Capitaux\"; \"Entreprise cotée\" -> \"Notoriété\"; \"Entreprise cotée\" -> \"Liquidité pour les actionnaires\"; \"Entreprise cotée\" -> \"Obligation d'information\";}",
+  "question": {
+   "enonce": "Quel est le premier but d'une introduction en bourse ?",
+   "choix": [
+    "Lever des capitaux",
+    "Supprimer ses impôts",
+    "Cacher ses comptes"
+   ],
+   "reponse": 0,
+   "explication": "La bourse sert à lever des fonds ; elle impose au contraire plus de transparence."
+  }
+ },
+ {
+  "id": "M1L03",
+  "module": 1,
+  "titre": "Pourquoi investir en bourse ?",
+  "simple": "Pour **faire travailler son argent**. On peut gagner de deux façons : les **dividendes** (part du bénéfice distribuée) et la **plus-value** (revendre plus cher qu'à l'achat). Mais on peut aussi **perdre**.",
+  "intermediaire": "Sur le long terme, les actions ont vocation à rapporter davantage qu'un compte d'épargne, en échange d'un risque plus élevé. Rien n'est garanti : ni le dividende, ni le cours.",
+  "avance": "Le surcroît de rendement attendu est la **prime de risque**. Elle n'est qu'une espérance : sur une période donnée, le rendement réalisé peut être négatif et inférieur au taux sans risque.",
+  "exemple": "100 000 FCFA investis ; 6 000 FCFA de dividendes et +8 000 FCFA de valeur : gain de 14 000 FCFA. Si le cours baisse de 15 000 FCFA, on perd 9 000 FCFA.",
+  "image": "🌱 Comme planter un manguier : il peut donner des fruits, mais demande du temps et supporte les intempéries.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"Gains possibles\" -> \"Dividendes\"; \"Gains possibles\" -> \"Plus-value\";}",
+  "question": {
+   "enonce": "Le gain en bourse est-il garanti ?",
+   "choix": [
+    "Oui, toujours",
+    "Non, on peut perdre",
+    "Oui après un an"
+   ],
+   "reponse": 1,
+   "explication": "Aucun rendement boursier n'est garanti."
+  }
+ },
+ {
+  "id": "M1L04",
+  "module": 1,
+  "titre": "Qui intervient sur le marché boursier ?",
+  "simple": "Les **émetteurs** (entreprises, États), les **investisseurs** (vous !), les **intermédiaires** (les SGI, par qui passent vos ordres), la **bourse** (qui organise les échanges), le **dépositaire** (qui conserve les titres) et le **régulateur** (qui surveille).",
+  "intermediaire": "Dans l'UEMOA : la BRVM organise les cotations, le DC/BR assure la conservation et le règlement, l'AMF-UMOA agrée et contrôle les intervenants.",
+  "avance": "La séparation négociation / règlement-livraison / supervision limite les conflits d'intérêts et le risque de contrepartie.",
+  "exemple": "Koffi veut acheter 5 actions : il donne l'ordre à sa SGI, qui le transmet à la BRVM.",
+  "image": "⚽ Comme un match : des joueurs, un terrain, des règles et un arbitre.",
+  "schema": "digraph{rankdir=LR; \"Investisseur\" -> \"SGI\" -> \"BRVM\" -> \"DC/BR\"}",
+  "question": {
+   "enonce": "Par qui doit passer un particulier pour acheter une action à la BRVM ?",
+   "choix": [
+    "Une SGI agréée",
+    "La mairie",
+    "L'entreprise au guichet uniquement"
+   ],
+   "reponse": 0,
+   "explication": "Les transactions sur titres cotés passent par une SGI (sauf dérogation)."
+  }
+ },
+ {
+  "id": "M1L05",
+  "module": 1,
+  "titre": "Quelle est la différence entre épargne et investissement ?",
+  "simple": "**Épargner**, c'est mettre de côté, avec peu de risque, pour les besoins proches. **Investir**, c'est placer de l'argent dans un actif qui peut rapporter plus, mais peut aussi perdre de la valeur.",
+  "intermediaire": "Règle de prudence : constituer d'abord une **réserve de précaution** (souvent 3 à 6 mois de dépenses), puis investir seulement ce dont on n'aura pas besoin avant plusieurs années.",
+  "avance": "La frontière tient au couple horizon / volatilité acceptée. Une épargne nominalement stable peut perdre du pouvoir d'achat si son taux est inférieur à l'inflation.",
+  "exemple": "Salaire de 300 000 FCFA, dépenses de 250 000 FCFA : garder 750 000 FCFA (3 mois) en réserve avant d'investir.",
+  "image": "🐷 La tirelire protège ; 🌾 le champ produit, mais dépend de la saison.",
+  "schema": "digraph{rankdir=LR; \"Revenus\" -> \"Dépenses\" -> \"Épargne de précaution\" -> \"Investissement\"}",
+  "question": {
+   "enonce": "Que faire avant d'investir en actions ?",
+   "choix": [
+    "Emprunter le maximum",
+    "Constituer une épargne de précaution",
+    "Attendre la retraite"
+   ],
+   "reponse": 1,
+   "explication": "La réserve évite de devoir vendre au mauvais moment."
+  }
+ },
+ {
+  "id": "M1L06",
+  "module": 1,
+  "titre": "Comment fonctionne le marché primaire ?",
+  "simple": "C'est le **marché du neuf** : les titres sont vendus pour la première fois. L'argent va **à l'émetteur** (entreprise ou État).",
+  "intermediaire": "L'opération (offre publique) fixe un prix, une période de souscription et un nombre de titres. En cas de forte demande, les ordres peuvent être réduits.",
+  "avance": "Les États de l'UMOA émettent aussi des titres par adjudication via UMOA-Titres. La sursouscription conduit à une allocation au prorata ou selon des priorités prévues par la note d'information.",
+  "exemple": "Offre à 5 000 FCFA l'action ; vous demandez 20 actions (100 000 FCFA) et n'en recevez que 12 en cas de réduction.",
+  "image": "🚗 Acheter une voiture neuve chez le concessionnaire.",
+  "schema": "digraph{rankdir=LR; \"Émetteur\" -> \"Offre publique\" -> \"Souscripteurs\"}",
+  "question": {
+   "enonce": "Sur le marché primaire, qui reçoit l'argent ?",
+   "choix": [
+    "L'émetteur",
+    "Un ancien actionnaire uniquement",
+    "La BRVM"
+   ],
+   "reponse": 0,
+   "explication": "Lors d'une émission nouvelle, les fonds vont à l'émetteur. (Dans une cession d'actions existantes, ils vont au vendeur initial, par exemple l'État.)"
+  }
+ },
+ {
+  "id": "M1L07",
+  "module": 1,
+  "titre": "Comment fonctionne le marché secondaire ?",
+  "simple": "C'est le **marché de l'occasion** : les investisseurs s'échangent entre eux des titres déjà émis. L'argent passe de l'acheteur au vendeur.",
+  "intermediaire": "Le prix (le **cours**) change selon l'offre et la demande. La BRVM est ce marché pour les titres qu'elle cote.",
+  "avance": "La liquidité du secondaire conditionne la prime exigée au primaire : un titre difficile à revendre doit offrir un rendement supérieur.",
+  "exemple": "Fatou vend 10 actions à 6 000 FCFA à Moussa : Fatou reçoit 60 000 FCFA (moins les frais), l'entreprise ne reçoit rien.",
+  "image": "🔁 Revendre sa voiture à un particulier.",
+  "schema": "digraph{rankdir=LR; \"Vendeur\" -> \"BRVM\" -> \"Acheteur\"}",
+  "question": {
+   "enonce": "L'entreprise encaisse-t-elle l'argent d'une revente entre investisseurs ?",
+   "choix": [
+    "Oui",
+    "Non"
+   ],
+   "reponse": 1,
+   "explication": "Le secondaire transfère la propriété entre investisseurs."
+  }
+ },
+ {
+  "id": "M1L08",
+  "module": 1,
+  "titre": "Qu'est-ce qu'une introduction en bourse (IPO) ?",
+  "simple": "**IPO** signifie *Initial Public Offering* : c'est la **première fois** qu'une entreprise propose ses actions au public et devient cotée.",
+  "intermediaire": "Étapes : préparation des comptes, note d'information visée par le régulateur, période de souscription, puis première cotation.",
+  "avance": "La valorisation d'introduction (multiples comparables, actualisation des flux) intègre souvent une décote ; la performance après cotation reste incertaine dans les deux sens.",
+  "exemple": "Prix d'introduction 8 000 FCFA ; premier cours 8 600 FCFA (+7,5 %) ou 7 400 FCFA (−7,5 %) : les deux sont possibles.",
+  "image": "🎉 L'ouverture officielle d'une boutique au grand public.",
+  "schema": "digraph{rankdir=LR; \"Préparation\" -> \"Visa du régulateur\" -> \"Souscription\" -> \"Première cotation\"}",
+  "question": {
+   "enonce": "Une IPO garantit-elle une hausse ?",
+   "choix": [
+    "Oui",
+    "Non"
+   ],
+   "reponse": 1,
+   "explication": "Le cours peut monter ou baisser après l'introduction."
+  }
+ },
+ {
+  "id": "M2L01",
+  "module": 2,
+  "titre": "Présentation de la BRVM",
+  "simple": "La **BRVM** (Bourse Régionale des Valeurs Mobilières) est la bourse **commune aux huit pays de l'UEMOA**. Son siège est à **Abidjan** et elle dispose d'une antenne nationale dans chaque pays. On y négocie en **FCFA**.",
+  "intermediaire": "C'est un marché électronique : les ordres transmis par les SGI sont confrontés dans un carnet d'ordres central.",
+  "avance": "L'intégration régionale mutualise l'infrastructure et la liquidité de huit économies sous une monnaie et un cadre réglementaire communs, ce qui supprime le risque de change entre pays membres.",
+  "exemple": "Un épargnant de Niamey peut acheter, via une SGI, l'action d'une société sénégalaise ou ivoirienne.",
+  "image": "🌍 Un marché central partagé par huit voisins.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"BRVM (Abidjan)\" -> \"Bénin\"; \"BRVM (Abidjan)\" -> \"Burkina Faso\"; \"BRVM (Abidjan)\" -> \"Côte d'Ivoire\"; \"BRVM (Abidjan)\" -> \"Guinée-Bissau\"; \"BRVM (Abidjan)\" -> \"Mali\"; \"BRVM (Abidjan)\" -> \"Niger\"; \"BRVM (Abidjan)\" -> \"Sénégal\"; \"BRVM (Abidjan)\" -> \"Togo\";}",
+  "question": {
+   "enonce": "Combien de pays partagent la BRVM ?",
+   "choix": [
+    "5",
+    "8",
+    "15"
+   ],
+   "reponse": 1,
+   "explication": "Les huit États de l'UEMOA."
+  }
+ },
+ {
+  "id": "M2L02",
+  "module": 2,
+  "titre": "Historique et création",
+  "simple": "La BRVM a été **constituée le 18 décembre 1996** et a **démarré ses cotations le 16 septembre 1998**.",
+  "intermediaire": "Grandes évolutions : passage à la **cotation en continu** (16 septembre 2013), nouveaux compartiments et indices **BRVM 30** et **BRVM Prestige** (2 janvier 2023), règlement-livraison en **J+2** (4 décembre 2025).",
+  "avance": "La réduction du cycle J+3 → J+2 diminue l'exposition au risque de contrepartie et rapproche le marché des pratiques internationales.",
+  "exemple": "Depuis le 4 décembre 2025, une vente exécutée un lundi est normalement réglée le mercredi.",
+  "image": "🕰️ D'un marché de quelques heures à une cotation en continu.",
+  "schema": "digraph{rankdir=LR; \"1996 Constitution\" -> \"1998 Cotations\" -> \"2013 Continu\" -> \"2023 Nouveaux indices\" -> \"2025 J+2\"}",
+  "question": {
+   "enonce": "Quand la BRVM a-t-elle démarré ses cotations ?",
+   "choix": [
+    "1975",
+    "1998",
+    "2013"
+   ],
+   "reponse": 1,
+   "explication": "Démarrage le 16 septembre 1998."
+  }
+ },
+ {
+  "id": "M2L03",
+  "module": 2,
+  "titre": "Les huit pays de l'UEMOA",
+  "simple": "**Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo.** Ils partagent le **franc CFA (XOF)**.",
+  "intermediaire": "La **BCEAO** est leur banque centrale commune. Les règles du marché financier sont elles aussi communes.",
+  "avance": "La parité fixe XOF/euro élimine le risque de change avec la zone euro pour un investisseur en euros, sans éliminer le risque pays propre à chaque émetteur.",
+  "exemple": "Une action de 10 000 FCFA coûte le même prix en FCFA à Lomé qu'à Bamako (hors frais locaux éventuels).",
+  "image": "🤝 Huit membres, une même monnaie.",
+  "schema": "",
+  "question": {
+   "enonce": "Lequel n'est PAS membre de l'UEMOA ?",
+   "choix": [
+    "Togo",
+    "Ghana",
+    "Mali"
+   ],
+   "reponse": 1,
+   "explication": "Le Ghana a sa propre monnaie et sa propre bourse."
+  }
+ },
+ {
+  "id": "M2L04",
+  "module": 2,
+  "titre": "Organisation du marché financier régional",
+  "simple": "Trois piliers : l'**AMF-UMOA** (le gendarme), la **BRVM** (le marché) et le **DC/BR** (le coffre-fort et la caisse). Autour d'eux : les SGI et les autres intervenants agréés.",
+  "intermediaire": "L'**AMF-UMOA** a succédé au **CREPMF** : on trouve encore l'ancien nom sur les textes plus anciens. La BRVM et le DC/BR assurent les infrastructures.",
+  "avance": "Distinguer le pôle public (régulation) du pôle privé (infrastructures concédées) aide à lire les textes : règlement général, instructions, décisions et avis.",
+  "exemple": "Avant de confier 200 000 FCFA à un « conseiller », vérifiez qu'il figure parmi les intervenants agréés.",
+  "image": "🏛️ Un arbitre, un stade, un greffe.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"AMF-UMOA (régulation)\" -> \"BRVM\"; \"AMF-UMOA (régulation)\" -> \"DC/BR\"; \"AMF-UMOA (régulation)\" -> \"SGI et intervenants\";}",
+  "question": {
+   "enonce": "Quel organisme régule le marché ?",
+   "choix": [
+    "AMF-UMOA",
+    "DC/BR",
+    "Une SGI"
+   ],
+   "reponse": 0,
+   "explication": "L'AMF-UMOA (ex-CREPMF) est le régulateur."
+  }
+ },
+ {
+  "id": "M2L05",
+  "module": 2,
+  "titre": "Les sociétés cotées",
+  "simple": "Ce sont les entreprises dont les actions s'achètent à la BRVM : **banques, télécommunications, agro-industrie, distribution, énergie, services publics**, etc. La Côte d'Ivoire en fournit le plus grand nombre.",
+  "intermediaire": "Le marché des actions compte trois compartiments : **Prestige**, **Principal** et **Croissance** (PME à fort potentiel). La liste à jour figure dans le Bulletin Officiel de la Cote.",
+  "avance": "L'éligibilité Prestige suppose notamment 10 ans d'activité, une capitalisation d'au moins 50 milliards FCFA, un flottant d'au moins 20 % (4 millions d'actions au minimum), des publications à temps et un engagement RSE (critères annoncés en 2023).",
+  "exemple": "Exemple réel : **Sonatel (SNTS)** a divisé son action par 10 le 26 octobre 2026. Clôture du 19 octobre : 42 800 FCFA, soit environ 4 280 FCFA après division. La valeur détenue ne change pas.",
+  "image": "🏬 Une galerie de commerces classés par catégories.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"Actions BRVM\" -> \"Prestige\"; \"Actions BRVM\" -> \"Principal\"; \"Actions BRVM\" -> \"Croissance\";}",
+  "question": {
+   "enonce": "Après un fractionnement par 10, un détenteur de 10 actions en a...",
+   "choix": [
+    "1",
+    "10",
+    "100"
+   ],
+   "reponse": 2,
+   "explication": "Il en détient 100, chacune valant environ dix fois moins."
+  }
+ },
+ {
+  "id": "M2L06",
+  "module": 2,
+  "titre": "Les SGI et les autres acteurs du marché",
+  "simple": "La **SGI** (Société de Gestion et d'Intermédiation) est votre porte d'entrée : elle ouvre votre compte-titres, transmet vos ordres et conserve vos avoirs.",
+  "intermediaire": "Autres acteurs agréés : sociétés de gestion d'OPCVM (fonds), sociétés de gestion de patrimoine, apporteurs d'affaires, conseils en investissements boursiers.",
+  "avance": "Une société de gestion pour compte de tiers ne détient ni les titres ni les fonds de ses clients : la tenue de compte relève d'intervenants habilités, dont les SGI.",
+  "exemple": "Comparez les grilles tarifaires : sur 1 000 000 FCFA, 1 % de frais représente 10 000 FCFA.",
+  "image": "🚪 La SGI est la porte et le guichet.",
+  "schema": "",
+  "question": {
+   "enonce": "Qui transmet vos ordres à la BRVM ?",
+   "choix": [
+    "La SGI",
+    "La BCEAO",
+    "La société cotée"
+   ],
+   "reponse": 0,
+   "explication": "C'est le rôle de la SGI."
+  }
+ },
+ {
+  "id": "M2L07",
+  "module": 2,
+  "titre": "Le rôle du DC/BR",
+  "simple": "Le **Dépositaire Central / Banque de Règlement** conserve les titres de façon **dématérialisée** (inscrits en compte) et s'assure qu'après une transaction, l'acheteur reçoit les titres et le vendeur l'argent.",
+  "intermediaire": "Le **règlement-livraison** intervient en **J+2** jours ouvrés depuis le 4 décembre 2025.",
+  "avance": "La livraison contre paiement supprime le risque de livrer sans être payé. Les retards de règlement font l'objet d'un dispositif dédié.",
+  "exemple": "Achat le jeudi : règlement normalement le lundi suivant (hors jours fériés), le week-end ne comptant pas.",
+  "image": "🔐 Le coffre-fort et le caissier du marché.",
+  "schema": "digraph{rankdir=LR; \"Transaction (J)\" -> \"Compensation\" -> \"Règlement-livraison (J+2)\"}",
+  "question": {
+   "enonce": "J+2 signifie...",
+   "choix": [
+    "2 heures",
+    "2 jours ouvrés après la transaction",
+    "2 semaines"
+   ],
+   "reponse": 1,
+   "explication": "Deux jours ouvrés."
+  }
+ },
+ {
+  "id": "M2L08",
+  "module": 2,
+  "titre": "Les indices boursiers",
+  "simple": "Un **indice** est un **thermomètre** : un seul chiffre qui résume l'évolution d'un groupe d'actions.",
+  "intermediaire": "Le **BRVM Composite** suit l'ensemble des actions cotées ; le **BRVM 30** les 30 plus actives ; le **BRVM Prestige** le compartiment Prestige. Il existe aussi sept indices sectoriels.",
+  "avance": "Ces indices sont pondérés par la capitalisation : un grand titre pèse davantage qu'une petite valeur.",
+  "exemple": "Si l'indice passe de 200 à 210 points, il gagne 5 %. Cela ne veut pas dire que chaque action a gagné 5 %.",
+  "image": "🌡️ La température moyenne du marché.",
+  "schema": "",
+  "question": {
+   "enonce": "Un indice qui monte signifie que toutes les actions montent.",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "reponse": 1,
+   "explication": "C'est une moyenne : certaines peuvent baisser."
+  }
+ },
+ {
+  "id": "M2L09",
+  "module": 2,
+  "titre": "Le fonctionnement des séances de cotation",
+  "simple": "Horaires normaux (UTC) : **pré-ouverture 9h00–9h45**, **fixing d'ouverture 9h45**, **cotation en continu 9h45–14h00**, **pré-clôture 14h00–14h30**, **fixing de clôture 14h30**, **négociation au dernier cours 14h30–15h00**.",
+  "intermediaire": "Au **fixing**, les ordres accumulés donnent un prix unique. En **continu**, chaque ordre compatible est exécuté immédiatement. Les horaires peuvent changer la veille de jours fériés : consultez les avis.",
+  "avance": "Les variations quotidiennes sont encadrées : on observe sur la cote un plafond d'environ **±7,5 %** par rapport au cours de référence. Confirmez la règle en vigueur auprès de votre SGI ou des instructions de la BRVM.",
+  "exemple": "Cours de référence 10 000 FCFA : avec ±7,5 %, le titre évolue entre 9 250 et 10 750 FCFA sur la séance.",
+  "image": "⏰ Une journée de marché avec ouverture et fermeture.",
+  "schema": "digraph{rankdir=LR; \"Pré-ouverture\" -> \"Fixing 9h45\" -> \"Continu\" -> \"Fixing 14h30\" -> \"Dernier cours\"}",
+  "question": {
+   "enonce": "Que se passe-t-il au fixing ?",
+   "choix": [
+    "Un prix unique est calculé",
+    "Le marché ferme une semaine",
+    "Les dividendes sont payés"
+   ],
+   "reponse": 0,
+   "explication": "Le fixing confronte les ordres accumulés à un prix unique."
+  }
+ },
+ {
+  "id": "M2L10",
+  "module": 2,
+  "titre": "Comment consulter le Bulletin Officiel de la Cote (BOC) ?",
+  "simple": "Le **BOC** est le **journal officiel** du marché, établi après chaque séance. Il se télécharge sur **www.brvm.org** (publications / bulletins officiels de la cote).",
+  "intermediaire": "On y lit : indices, cours, variations, volumes, valeurs échangées, dividendes, PER, obligations et avis. Vérifiez toujours la **date** du bulletin.",
+  "avance": "Pour une étude quantitative, constituez une base à partir des BOC quotidiens, en traitant les opérations sur titres (fractionnements, dividendes) avant de calculer des rendements.",
+  "exemple": "Repérez la ligne d'une société : cours précédent, cours de clôture, variation, volume, dernier dividende net et PER.",
+  "image": "📰 Le journal quotidien de la bourse.",
+  "schema": "digraph{rankdir=LR; \"Séance\" -> \"BOC publié\" -> \"Lecture\" -> \"Décision informée\"}",
+  "question": {
+   "enonce": "Quel est le support officiel d'information après séance ?",
+   "choix": [
+    "Un groupe de messagerie",
+    "Le BOC",
+    "Une rumeur"
+   ],
+   "reponse": 1,
+   "explication": "Le Bulletin Officiel de la Cote."
+  }
+ },
+ {
+  "id": "M4L01",
+  "module": 4,
+  "titre": "Qu'est-ce qu'une action ?",
+  "simple": "Une **action** est une **part de propriété** d'une entreprise. En l'achetant, vous devenez **copropriétaire**, à hauteur de votre part.",
+  "intermediaire": "Elle donne droit aux dividendes s'ils sont décidés, au vote en assemblée générale et à l'information. La responsabilité est limitée à la somme investie.",
+  "avance": "L'action est un droit résiduel : l'actionnaire est servi après les créanciers. C'est pourquoi son rendement exigé est supérieur à celui de la dette.",
+  "exemple": "Société à 1 000 000 d'actions : avec 1 000 actions, vous possédez 0,1 % du capital.",
+  "image": "🍰 Une part de gâteau.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"Action\" -> \"Dividende éventuel\"; \"Action\" -> \"Droit de vote\"; \"Action\" -> \"Droit à l'information\";}",
+  "question": {
+   "enonce": "Un actionnaire est...",
+   "choix": [
+    "Un prêteur",
+    "Un copropriétaire",
+    "Un salarié"
+   ],
+   "reponse": 1,
+   "explication": "L'action est un titre de propriété."
+  }
+ },
+ {
+  "id": "M4L02",
+  "module": 4,
+  "titre": "Comment devient-on actionnaire ?",
+  "simple": "On ouvre un **compte-titres** chez une SGI, on y dépose de l'argent, puis on passe un **ordre d'achat** ou on **souscrit** à une offre publique.",
+  "intermediaire": "Une fois l'ordre exécuté et réglé (J+2), les titres sont inscrits sur votre compte.",
+  "avance": "Le droit au dividende dépend de la détention à la date prévue par l'avis de paiement ; le cours est ajusté au détachement.",
+  "exemple": "Achat de 20 actions à 4 000 FCFA = 80 000 FCFA, plus les frais.",
+  "image": "📝 Votre nom inscrit au registre des copropriétaires.",
+  "schema": "digraph{rankdir=LR; \"SGI\" -> \"Compte-titres\" -> \"Ordre\" -> \"Actions inscrites\"}",
+  "question": {
+   "enonce": "Où les actions sont-elles conservées ?",
+   "choix": [
+    "Sous forme de papier chez vous",
+    "Sur un compte-titres",
+    "Sur un compte mobile money"
+   ],
+   "reponse": 1,
+   "explication": "Les titres sont dématérialisés."
+  }
+ },
+ {
+  "id": "M4L03",
+  "module": 4,
+  "titre": "Comment gagner de l'argent avec une action ?",
+  "simple": "Deux sources : le **dividende** et la **plus-value** (vendre plus cher qu'on a acheté). La perte s'appelle **moins-value**.",
+  "intermediaire": "La performance totale additionne les deux, moins les frais et les impôts.",
+  "avance": "Rendement total : R = (P₁ − P₀ + D) / P₀. Sur plusieurs périodes, on compose les rendements au lieu de les additionner.",
+  "exemple": "Achat 10 000, vente 11 000, dividende 500 : (1 000 + 500) / 10 000 = **15 %** avant frais et impôts.",
+  "image": "🐄 Une vache : le lait (dividende) et le prix de revente (plus-value).",
+  "schema": "",
+  "question": {
+   "enonce": "Achat 5 000, vente 5 500, dividende 250. Performance brute ?",
+   "choix": [
+    "10 %",
+    "15 %",
+    "5 %"
+   ],
+   "reponse": 1,
+   "explication": "(500 + 250) / 5 000 = 15 %."
+  }
+ },
+ {
+  "id": "M4L04",
+  "module": 4,
+  "titre": "Comment fonctionne le dividende ?",
+  "simple": "Le **dividende** est la part du bénéfice que l'entreprise **distribue** aux actionnaires. L'**assemblée générale** décide de son montant. Il **n'est pas garanti**.",
+  "intermediaire": "Le BOC affiche souvent le dividende **net** (après retenue à la source). La fiscalité varie selon le pays et le profil : vérifiez la règle en vigueur.",
+  "avance": "Le **payout ratio** (dividende / bénéfice par action) mesure la part distribuée. Un payout durablement supérieur à 100 % puise dans les réserves.",
+  "exemple": "100 actions × 450 FCFA = 45 000 FCFA de dividendes.",
+  "image": "🌳 La récolte annuelle, abondante, maigre ou nulle.",
+  "schema": "digraph{rankdir=LR; \"Bénéfice\" -> \"Assemblée générale\" -> \"Dividende\" -> \"Compte de l'actionnaire\"}",
+  "question": {
+   "enonce": "Qui décide du dividende ?",
+   "choix": [
+    "La BRVM",
+    "L'assemblée générale des actionnaires",
+    "La SGI"
+   ],
+   "reponse": 1,
+   "explication": "C'est l'assemblée générale."
+  }
+ },
+ {
+  "id": "M4L05",
+  "module": 4,
+  "titre": "Comment calculer le rendement d'une action ?",
+  "simple": "**Rendement du dividende = Dividende par action ÷ Cours × 100.** C'est ce que rapporte le dividende par rapport au prix payé.",
+  "intermediaire": "Sur votre prix d'achat, on parle de rendement sur coût ; sur le cours actuel, de rendement courant.",
+  "avance": "Un rendement très élevé peut signaler un dividende exceptionnel ou un cours effondré : analysez sa **pérennité**.",
+  "exemple": "Dividende 400, cours 5 000 : 400 / 5 000 × 100 = **8 %**.",
+  "image": "📏 Le loyer comparé au prix de la maison.",
+  "schema": "",
+  "question": {
+   "enonce": "Cours 8 000, dividende 400. Rendement ?",
+   "choix": [
+    "4 %",
+    "5 %",
+    "8 %"
+   ],
+   "reponse": 1,
+   "explication": "400 / 8 000 = 5 %."
+  }
+ },
+ {
+  "id": "M4L06",
+  "module": 4,
+  "titre": "Pourquoi le cours d'une action augmente ou baisse ?",
+  "simple": "Parce que **l'offre et la demande** changent. Plus d'acheteurs que de vendeurs : le prix tend à monter ; l'inverse : il tend à baisser.",
+  "intermediaire": "Facteurs : résultats, dividende annoncé, perspectives du secteur, taux d'intérêt, climat politique et économique, liquidité, comportements collectifs.",
+  "avance": "En théorie, P = Σ Dₜ/(1+k)ᵗ. Sur un marché peu liquide, les écarts à la valeur fondamentale peuvent persister.",
+  "exemple": "Fait réel : du 13 au 26 novembre 2026, le BRVM Composite est passé de 518,96 à 453,57 points (−12,6 %) après une forte hausse depuis janvier (source : Agence Ecofin, 27/11/2026). Aucune cause unique n'est établie.",
+  "image": "⚖️ Une balance entre acheteurs et vendeurs.",
+  "schema": "digraph{rankdir=LR; \"Informations\" -> \"Anticipations\" -> \"Offre et demande\" -> \"Cours\"}",
+  "question": {
+   "enonce": "Forte demande et peu de vendeurs : le cours tend à...",
+   "choix": [
+    "Monter",
+    "Baisser",
+    "Rester fixe"
+   ],
+   "reponse": 0,
+   "explication": "La rareté fait monter le prix."
+  }
+ },
+ {
+  "id": "M4L07",
+  "module": 4,
+  "titre": "Quels sont les risques liés aux actions ?",
+  "simple": "**Perte en capital** (le cours baisse), **absence de dividende**, **illiquidité** (difficile de vendre), **faillite** de l'entreprise.",
+  "intermediaire": "On réduit (sans supprimer) ces risques en diversifiant, en investissant sur la durée et en n'engageant que l'argent disponible.",
+  "avance": "Le risque total se décompose en risque **systématique** (marché, non diversifiable) et **spécifique** (diversifiable).",
+  "exemple": "Une chute de 30 % exige ensuite une hausse de **42,9 %** pour revenir au point de départ.",
+  "image": "🌧️ La pluie peut aider le champ ou l'inonder.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"Risques\" -> \"Baisse du cours\"; \"Risques\" -> \"Pas de dividende\"; \"Risques\" -> \"Illiquidité\"; \"Risques\" -> \"Faillite\";}",
+  "question": {
+   "enonce": "Après −50 %, quelle hausse faut-il pour revenir au départ ?",
+   "choix": [
+    "50 %",
+    "75 %",
+    "100 %"
+   ],
+   "reponse": 2,
+   "explication": "De 50 à 100, il faut doubler."
+  }
+ },
+ {
+  "id": "M5L01",
+  "module": 5,
+  "titre": "Qu'est-ce qu'une obligation ?",
+  "simple": "Une **obligation** est un **prêt** que vous accordez à un État ou à une entreprise. En échange, il vous verse des **intérêts (coupons)** et vous **rembourse** selon un calendrier.",
+  "intermediaire": "Elle a une valeur **nominale**, un **taux**, une **échéance** et un mode de remboursement (en une fois ou par tranches : amortissable).",
+  "avance": "Beaucoup de titres cotés à la BRVM sont amortissables : le nominal restant diminue et les coupons avec lui. Lisez toujours le tableau d'amortissement.",
+  "exemple": "Prêt de 1 000 000 FCFA à 6 % : 60 000 FCFA d'intérêts par an, puis remboursement du capital.",
+  "image": "🤲 Vous êtes la banque.",
+  "schema": "digraph{rankdir=LR; \"Vous prêtez\" -> \"Coupons\" -> \"Remboursement\"}",
+  "question": {
+   "enonce": "Acheter une obligation, c'est...",
+   "choix": [
+    "Prêter de l'argent",
+    "Devenir propriétaire",
+    "Assurer l'entreprise"
+   ],
+   "reponse": 0,
+   "explication": "L'obligation est un titre de créance."
+  }
+ },
+ {
+  "id": "M5L02",
+  "module": 5,
+  "titre": "Différence entre action et obligation",
+  "simple": "**Action** : vous êtes propriétaire, revenu variable. **Obligation** : vous êtes créancier, revenu fixé à l'avance (si l'émetteur paie).",
+  "intermediaire": "En cas de difficulté, les créanciers passent **avant** les actionnaires.",
+  "avance": "Le profil de gain de l'obligation est asymétrique : gain plafonné, perte potentiellement importante en cas de défaut.",
+  "exemple": "500 000 FCFA en obligation à 6 % : 30 000 FCFA prévus par an. En actions, le dividende peut être 0 ou 50 000 FCFA.",
+  "image": "👷 L'associé partage les résultats ; le prêteur attend son échéance.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"Titres\" -> \"Action : propriété\"; \"Titres\" -> \"Obligation : créance\";}",
+  "question": {
+   "enonce": "Qui est remboursé en premier en cas de liquidation ?",
+   "choix": [
+    "L'actionnaire",
+    "L'obligataire"
+   ],
+   "reponse": 1,
+   "explication": "La dette prime sur le capital."
+  }
+ },
+ {
+  "id": "M5L03",
+  "module": 5,
+  "titre": "Fonctionnement des intérêts ou coupons",
+  "simple": "**Coupon annuel = Nominal × Taux.** Il peut être payé chaque année, semestre ou trimestre.",
+  "intermediaire": "Si le taux est annuel et le paiement semestriel, chaque coupon vaut environ la moitié du coupon annuel.",
+  "avance": "Entre deux coupons, l'acheteur paie au vendeur le **coupon couru** ; le BOC l'affiche séparément du cours.",
+  "exemple": "Nominal 10 000 à 6 % payé par semestre : 300 FCFA deux fois par an.",
+  "image": "📅 Un loyer versé à date fixe.",
+  "schema": "",
+  "question": {
+   "enonce": "Nominal 100 000 à 7 % annuel : coupon ?",
+   "choix": [
+    "700",
+    "7 000",
+    "70 000"
+   ],
+   "reponse": 1,
+   "explication": "100 000 × 7 % = 7 000 FCFA."
+  }
+ },
+ {
+  "id": "M5L04",
+  "module": 5,
+  "titre": "Échéance et remboursement",
+  "simple": "L'**échéance** est la date de fin du prêt. **In fine** : tout le capital est rendu à la fin. **Amortissable** : il est rendu par morceaux.",
+  "intermediaire": "Un **différé** peut retarder le début du remboursement du capital.",
+  "avance": "La **duration** résume la sensibilité au taux ; elle est plus courte pour un titre amortissable que pour un in fine de même maturité.",
+  "exemple": "1 000 000 FCFA sur 5 ans amortissable : 200 000 FCFA de capital rendus chaque année.",
+  "image": "⛳ La ligne d'arrivée du prêt.",
+  "schema": "",
+  "question": {
+   "enonce": "Dans un remboursement in fine, le capital est rendu...",
+   "choix": [
+    "Chaque mois",
+    "À l'échéance",
+    "Jamais"
+   ],
+   "reponse": 1,
+   "explication": "En une fois à la fin."
+  }
+ },
+ {
+  "id": "M5L05",
+  "module": 5,
+  "titre": "Risque de crédit",
+  "simple": "C'est le risque que l'émetteur **ne paie pas** ses intérêts ou ne rembourse pas. Un taux plus élevé rémunère souvent un risque plus élevé.",
+  "intermediaire": "Regardez la solidité de l'émetteur, sa notation si elle existe et les **garanties** prévues.",
+  "avance": "L'écart de rendement (spread) par rapport à un titre souverain comparable reflète crédit et liquidité. Un titre souverain n'est pas sans risque.",
+  "exemple": "Entre 6 % et 9 %, les 3 points de plus sur 1 000 000 FCFA font 30 000 FCFA par an : quel risque les justifie ?",
+  "image": "🧾 Prêter à quelqu'un qui pourrait ne pas rembourser.",
+  "schema": "",
+  "question": {
+   "enonce": "Un taux très élevé signifie en général...",
+   "choix": [
+    "Aucun risque",
+    "Un risque plus élevé",
+    "Un remboursement garanti"
+   ],
+   "reponse": 1,
+   "explication": "Le rendement rémunère le risque."
+  }
+ },
+ {
+  "id": "M5L06",
+  "module": 5,
+  "titre": "Rendement obligataire",
+  "simple": "Le **rendement courant** = coupon annuel ÷ prix payé. Si vous payez moins que le nominal, le rendement augmente.",
+  "intermediaire": "Le **rendement à l'échéance** tient compte aussi du gain ou de la perte au remboursement.",
+  "avance": "Le TRA est le taux y tel que Prix = Σ Fluxₜ/(1+y)ᵗ. Prix et taux évoluent en sens inverse.",
+  "exemple": "Coupon 600, prix 9 500 : 600 / 9 500 = **6,32 %**.",
+  "image": "🔀 Une balançoire : quand les taux montent, le prix des anciennes obligations baisse.",
+  "schema": "",
+  "question": {
+   "enonce": "Quand les taux du marché montent, le prix d'une obligation existante tend à...",
+   "choix": [
+    "Monter",
+    "Baisser"
+   ],
+   "reponse": 1,
+   "explication": "Relation inverse."
+  }
+ },
+ {
+  "id": "M6L01",
+  "module": 6,
+  "titre": "Identifier ses objectifs",
+  "simple": "Demandez-vous : **pourquoi** j'investis, **quand** aurai-je besoin de l'argent, **combien** puis-je supporter de perdre ?",
+  "intermediaire": "Exemples d'objectifs : retraite, études des enfants, projet immobilier, revenu complémentaire.",
+  "avance": "Formalisez horizon, rendement visé, contrainte de liquidité et perte maximale tolérée : c'est votre politique d'investissement.",
+  "exemple": "Objectif : 2 000 000 FCFA dans 6 ans pour les études d'un enfant.",
+  "image": "🎯 On vise avant de tirer.",
+  "schema": "",
+  "question": {
+   "enonce": "Première étape ?",
+   "choix": [
+    "Choisir une action à la mode",
+    "Définir ses objectifs",
+    "Vendre"
+   ],
+   "reponse": 1,
+   "explication": "Les objectifs guident le reste."
+  }
+ },
+ {
+  "id": "M6L02",
+  "module": 6,
+  "titre": "Choisir une SGI agréée",
+  "simple": "Choisissez une SGI **agréée par l'AMF-UMOA**. La liste figure sur le site de la BRVM.",
+  "intermediaire": "Comparez frais, montant minimum, service en ligne, qualité de l'information et proximité.",
+  "avance": "Demandez la grille tarifaire homologuée : courtage, droits de garde, frais de tenue de compte, commissions de marché.",
+  "exemple": "SGI A : 1 % de courtage ; SGI B : 0,8 %. Sur 500 000 FCFA : 5 000 contre 4 000 FCFA (hypothèse).",
+  "image": "🔍 Comparer avant de choisir son guichet.",
+  "schema": "",
+  "question": {
+   "enonce": "Que vérifier en priorité ?",
+   "choix": [
+    "La couleur du logo",
+    "L'agrément",
+    "Les promesses de gains"
+   ],
+   "reponse": 1,
+   "explication": "Sans agrément, n'envoyez pas d'argent. Méfiez-vous des gains « garantis »."
+  }
+ },
+ {
+  "id": "M6L03",
+  "module": 6,
+  "titre": "Ouvrir un compte-titres",
+  "simple": "La SGI vous demande en général une **pièce d'identité**, un **justificatif de domicile**, un formulaire et la signature d'une convention.",
+  "intermediaire": "La liste exacte des pièces dépend de la SGI. La diaspora peut souvent ouvrir à distance : renseignez-vous.",
+  "avance": "La procédure de connaissance du client (KYC) répond aux obligations de lutte contre le blanchiment.",
+  "exemple": "Dossier complet déposé un lundi ; numéro de compte reçu après vérification.",
+  "image": "🗂️ Comme ouvrir un compte bancaire.",
+  "schema": "",
+  "question": {
+   "enonce": "Le compte-titres sert à...",
+   "choix": [
+    "Recharger son téléphone",
+    "Détenir ses valeurs mobilières",
+    "Payer le loyer"
+   ],
+   "reponse": 1,
+   "explication": "Il enregistre vos titres."
+  }
+ },
+ {
+  "id": "M6L04",
+  "module": 6,
+  "titre": "Alimenter son compte",
+  "simple": "Vous **déposez l'argent** sur votre compte espèces chez la SGI (virement, chèque ou moyen accepté).",
+  "intermediaire": "Prévoyez le prix des titres **plus les frais**. Conservez les preuves de dépôt.",
+  "avance": "Ne versez jamais sur un compte personnel d'un tiers : les fonds vont sur un compte ouvert au nom de la SGI ou de ses clients.",
+  "exemple": "Pour 20 actions à 5 000 FCFA avec 1,5 % de frais (hypothèse) : 101 500 FCFA.",
+  "image": "💰 Remplir sa caisse avant le marché.",
+  "schema": "",
+  "question": {
+   "enonce": "Que faut-il prévoir en plus du prix des titres ?",
+   "choix": [
+    "Les frais",
+    "Rien",
+    "Un dividende"
+   ],
+   "reponse": 0,
+   "explication": "Courtage et commissions s'ajoutent."
+  }
+ },
+ {
+  "id": "M6L05",
+  "module": 6,
+  "titre": "Sélectionner une valeur mobilière",
+  "simple": "Choisissez à partir de **faits** : activité, résultats, dividende, prix, liquidité, et de vos objectifs.",
+  "intermediaire": "Lisez les états financiers publiés et le BOC. Une rumeur n'est pas une analyse.",
+  "avance": "Croisez valorisation (PER, rendement), solidité financière et liquidité (volume moyen, taux de rotation).",
+  "exemple": "Deux sociétés à 10 000 FCFA : l'une verse 700 FCFA avec des bénéfices stables, l'autre 0.",
+  "image": "🛒 Choisir ses mangues une par une.",
+  "schema": "",
+  "question": {
+   "enonce": "Meilleure base de sélection ?",
+   "choix": [
+    "Une rumeur",
+    "L'analyse des informations publiées",
+    "Le hasard"
+   ],
+   "reponse": 1,
+   "explication": "On s'appuie sur des sources vérifiables."
+  }
+ },
+ {
+  "id": "M6L06",
+  "module": 6,
+  "titre": "Passer un ordre d'achat",
+  "simple": "Vous indiquez : **sens** (achat), **valeur**, **quantité**, **type d'ordre**, **prix limite** éventuel et **durée de validité**.",
+  "intermediaire": "**Au marché** : priorité à l'exécution, prix non maîtrisé. **À cours limité** : vous fixez le prix maximal. **À la meilleure limite** : exécution au meilleur prix disponible en face ; le solde reste au carnet à ce prix.",
+  "avance": "Validités prévues par les règles de négociation : **jour**, **mensuel**, **à révocation** (90 jours au plus). Sans précision, l'ordre est réputé « jour ».",
+  "exemple": "« Achat 15 titres XYZ, limite 4 200 FCFA, valable jusqu'à la fin du mois. » Coût maximal hors frais : 63 000 FCFA.",
+  "image": "✍️ Un bon de commande précis.",
+  "schema": "",
+  "question": {
+   "enonce": "Quel ordre protège contre un prix trop élevé ?",
+   "choix": [
+    "Au marché",
+    "À cours limité",
+    "Aucun"
+   ],
+   "reponse": 1,
+   "explication": "La limite plafonne le prix."
+  }
+ },
+ {
+  "id": "M6L07",
+  "module": 6,
+  "titre": "Comprendre l'exécution d'un ordre",
+  "simple": "Un ordre s'exécute seulement s'il trouve une **contrepartie**. Il peut être exécuté **totalement**, **partiellement** ou **pas du tout**.",
+  "intermediaire": "Priorité : d'abord le meilleur prix, puis l'ordre arrivé le premier.",
+  "avance": "Sur les valeurs peu liquides, fractionnez et utilisez des limites : un ordre au marché peut « balayer » le carnet.",
+  "exemple": "Vous demandez 100 titres, seuls 60 sont offerts à votre limite : 60 exécutés, 40 en attente.",
+  "image": "🤝 Il faut deux mains pour conclure.",
+  "schema": "",
+  "question": {
+   "enonce": "Un ordre est-il toujours exécuté ?",
+   "choix": [
+    "Oui",
+    "Non"
+   ],
+   "reponse": 1,
+   "explication": "Il faut une contrepartie à un prix compatible."
+  }
+ },
+ {
+  "id": "M6L08",
+  "module": 6,
+  "titre": "Suivre son portefeuille",
+  "simple": "Vérifiez vos **avis d'opéré** et vos **relevés** ; suivez la valeur, le poids de chaque ligne et l'actualité des sociétés.",
+  "intermediaire": "Un suivi mensuel ou trimestriel suffit souvent à un investisseur de long terme.",
+  "avance": "Mesurez la performance nette de frais et comparez-la à un indice pertinent, idéalement en rendement total.",
+  "exemple": "Portefeuille 540 000 FCFA pour 500 000 investis : +8 %.",
+  "image": "🩺 Un bilan de santé régulier.",
+  "schema": "",
+  "question": {
+   "enonce": "Quel document confirme une transaction ?",
+   "choix": [
+    "L'avis d'opéré",
+    "Une publicité",
+    "Le menu"
+   ],
+   "reponse": 0,
+   "explication": "L'avis d'opéré détaille l'exécution."
+  }
+ },
+ {
+  "id": "M6L09",
+  "module": 6,
+  "titre": "Recevoir ses dividendes",
+  "simple": "Quand une société paie un dividende, il est **crédité sur votre compte** via votre SGI, généralement **net de retenue**.",
+  "intermediaire": "La date de paiement est annoncée par avis. Vérifiez le montant reçu.",
+  "avance": "Le cours est ajusté au détachement : le dividende n'est pas un gain « en plus » instantané.",
+  "exemple": "50 titres × 300 FCFA nets = 15 000 FCFA.",
+  "image": "📬 La récolte arrive dans votre grenier.",
+  "schema": "",
+  "question": {
+   "enonce": "Où arrive le dividende ?",
+   "choix": [
+    "Sur votre compte chez la SGI",
+    "À la mairie",
+    "Nulle part"
+   ],
+   "reponse": 0,
+   "explication": "Il est crédité sur votre compte."
+  }
+ },
+ {
+  "id": "M6L10",
+  "module": 6,
+  "titre": "Passer un ordre de vente",
+  "simple": "Même principe : **valeur, quantité, type d'ordre, limite, validité**. Le produit arrive après le **règlement (J+2)**.",
+  "intermediaire": "Vendez selon votre plan (objectif atteint, besoin, dégradation des fondamentaux), pas sous la panique.",
+  "avance": "Intégrez frais et éventuelle fiscalité : le seuil de rentabilité est supérieur au prix d'achat.",
+  "exemple": "Vente de 10 titres à 6 000 FCFA avec 1,5 % de frais (hypothèse) : 59 100 FCFA nets.",
+  "image": "🏷️ Mettre en vente à un prix réfléchi.",
+  "schema": "",
+  "question": {
+   "enonce": "Quand reçoit-on les fonds ?",
+   "choix": [
+    "Immédiatement toujours",
+    "Après le règlement-livraison (J+2)",
+    "Un an après"
+   ],
+   "reponse": 1,
+   "explication": "Le cycle est J+2."
+  }
+ },
+ {
+  "id": "M7L01",
+  "module": 7,
+  "titre": "Chiffre d'affaires et résultat net",
+  "simple": "Le **chiffre d'affaires** est ce que l'entreprise vend. Le **résultat net** est ce qui reste après toutes les charges et l'impôt.",
+  "intermediaire": "La **marge nette** = résultat net ÷ chiffre d'affaires. Comparez sur plusieurs années et avec le même secteur.",
+  "avance": "Pour les banques, on lit plutôt le produit net bancaire et le coefficient d'exploitation. Séparez le récurrent de l'exceptionnel.",
+  "exemple": "CA 50 milliards, résultat 6 milliards : marge nette 12 %.",
+  "image": "🧺 La recette du jour et ce qui reste après avoir payé les fournisseurs.",
+  "schema": "digraph{rankdir=LR; \"Chiffre d'affaires\" -> \"Charges\" -> \"Impôt\" -> \"Résultat net\"}",
+  "question": {
+   "enonce": "Le résultat net est...",
+   "choix": [
+    "Le total des ventes",
+    "Ce qui reste après charges et impôt",
+    "La dette"
+   ],
+   "reponse": 1,
+   "explication": "C'est le bénéfice final."
+  }
+ },
+ {
+  "id": "M7L02",
+  "module": 7,
+  "titre": "Bénéfice par action et PER",
+  "simple": "**BPA = Résultat net ÷ Nombre d'actions.** **PER = Cours ÷ BPA** : combien d'années de bénéfice actuel on paie.",
+  "intermediaire": "Un PER se compare au secteur et à l'historique. Bas n'est pas forcément « bon marché ».",
+  "avance": "PER = payout/(k − g) dans le modèle de Gordon prospectif : il dépend du risque et de la croissance attendue. Il perd son sens si le bénéfice est nul ou négatif.",
+  "exemple": "Résultat 5 milliards, 10 millions d'actions : BPA 500 FCFA. Cours 6 000 : PER = 12.",
+  "image": "⏳ En combien d'années le bénéfice « rembourse » le prix.",
+  "schema": "",
+  "question": {
+   "enonce": "Cours 9 000, BPA 750. PER ?",
+   "choix": [
+    "9",
+    "12",
+    "15"
+   ],
+   "reponse": 1,
+   "explication": "9 000 / 750 = 12."
+  }
+ },
+ {
+  "id": "M7L03",
+  "module": 7,
+  "titre": "Dividende et rentabilité",
+  "simple": "La **rentabilité des capitaux propres (ROE)** = résultat net ÷ capitaux propres : ce que rapporte l'argent des actionnaires.",
+  "intermediaire": "Croisez ROE, payout et rendement. Un dividende durable s'appuie sur des bénéfices réguliers.",
+  "avance": "Décomposition de DuPont : ROE = marge × rotation × levier. La croissance soutenable vaut environ ROE × (1 − payout).",
+  "exemple": "Résultat 3 milliards, fonds propres 20 milliards : ROE 15 %.",
+  "image": "⚙️ Le rendement de la machine.",
+  "schema": "",
+  "question": {
+   "enonce": "ROE = résultat net divisé par...",
+   "choix": [
+    "Capitaux propres",
+    "Chiffre d'affaires",
+    "Cours"
+   ],
+   "reponse": 0,
+   "explication": "Les capitaux propres."
+  }
+ },
+ {
+  "id": "M7L04",
+  "module": 7,
+  "titre": "Endettement et perspectives de croissance",
+  "simple": "La **dette** aide à grandir mais fragilise si elle est trop lourde. La **croissance** future dépend du marché, des investissements et de la gestion.",
+  "intermediaire": "Ratios : dettes financières ÷ capitaux propres ; dette nette ÷ excédent brut d'exploitation. (Ils ne s'appliquent pas tels quels aux banques.)",
+  "avance": "Actualisez les flux sous plusieurs scénarios plutôt qu'avec une seule hypothèse de croissance.",
+  "exemple": "Dette 8 milliards, fonds propres 20 milliards : gearing 0,4.",
+  "image": "🎒 Un sac à dos : utile, mais trop lourd il fait tomber.",
+  "schema": "",
+  "question": {
+   "enonce": "Une dette très élevée...",
+   "choix": [
+    "Supprime le risque",
+    "Augmente le risque",
+    "N'a aucun effet"
+   ],
+   "reponse": 1,
+   "explication": "Elle augmente la vulnérabilité."
+  }
+ },
+ {
+  "id": "M7L05",
+  "module": 7,
+  "titre": "Courbe des cours et tendances",
+  "simple": "La **courbe** montre l'histoire du prix. **Tendance haussière** : sommets et creux de plus en plus hauts. **Baissière** : de plus en plus bas.",
+  "intermediaire": "Regardez plusieurs horizons et tenez compte des fractionnements (ex. Sonatel, octobre 2026) pour ne pas voir une fausse chute.",
+  "avance": "L'analyse technique n'a pas de pouvoir prédictif garanti ; testez toute règle hors échantillon, frais inclus.",
+  "exemple": "Cours de 4 000 → 4 300 → 4 150 → 4 600 → 4 450 : creux croissants, tendance haussière.",
+  "image": "📈 La pente d'une route.",
+  "schema": "",
+  "question": {
+   "enonce": "Des sommets et creux de plus en plus bas indiquent une tendance...",
+   "choix": [
+    "Haussière",
+    "Baissière"
+   ],
+   "reponse": 1,
+   "explication": "C'est une tendance baissière."
+  }
+ },
+ {
+  "id": "M7L06",
+  "module": 7,
+  "titre": "Moyennes mobiles",
+  "simple": "La **moyenne mobile** lisse le cours en faisant la moyenne des dernières séances.",
+  "intermediaire": "MM20 réagit vite, MM50 lentement. Leur croisement est un signal souvent commenté, avec de fausses alertes.",
+  "avance": "La moyenne mobile est un filtre passe-bas : elle introduit un retard d'environ (n−1)/2 périodes.",
+  "exemple": "Cinq clôtures 100, 102, 101, 105, 107 : MM5 = 103.",
+  "image": "🧹 Balayer le bruit.",
+  "schema": "",
+  "question": {
+   "enonce": "MM3 de 90, 100, 110 ?",
+   "choix": [
+    "90",
+    "100",
+    "110"
+   ],
+   "reponse": 1,
+   "explication": "(90+100+110)/3 = 100."
+  }
+ },
+ {
+  "id": "M7L07",
+  "module": 7,
+  "titre": "Supports, résistances et volumes",
+  "simple": "Un **support** est une zone où la baisse s'arrête souvent ; une **résistance**, où la hausse bute. Le **volume** indique le nombre de titres échangés.",
+  "intermediaire": "Une cassure accompagnée d'un fort volume est jugée plus significative.",
+  "avance": "Sur les titres peu traités, ces niveaux reposent sur peu d'observations et sont fragiles.",
+  "exemple": "Rebonds répétés vers 3 800 FCFA et blocages vers 4 500 FCFA.",
+  "image": "🏠 Le plancher et le plafond.",
+  "schema": "",
+  "question": {
+   "enonce": "Une résistance est...",
+   "choix": [
+    "Une zone de blocage à la hausse",
+    "Un dividende",
+    "Un impôt"
+   ],
+   "reponse": 0,
+   "explication": "Le prix y bute souvent."
+  }
+ },
+ {
+  "id": "M8L01",
+  "module": 8,
+  "titre": "BRVM Composite",
+  "simple": "C'est l'indice **général** : il couvre **toutes les actions cotées**.",
+  "intermediaire": "Repère historique : **456,03 points** à la clôture du 30 novembre 2026 (BOC). Consultez le BOC pour la valeur actuelle.",
+  "avance": "La variante **Composite Total Return** réinvestit les dividendes : c'est la référence adaptée pour comparer un portefeuille.",
+  "exemple": "De 400 à 440 points : (440 − 400)/400 = +10 %.",
+  "image": "🌡️ La température de tout le marché.",
+  "schema": "",
+  "question": {
+   "enonce": "Que couvre le BRVM Composite ?",
+   "choix": [
+    "10 actions",
+    "Toutes les actions cotées",
+    "Les obligations seulement"
+   ],
+   "reponse": 1,
+   "explication": "Toutes les actions."
+  }
+ },
+ {
+  "id": "M8L02",
+  "module": 8,
+  "titre": "BRVM 30 et BRVM Prestige",
+  "simple": "**BRVM 30** : les **30 valeurs les plus actives** sur un trimestre. **BRVM Prestige** : les sociétés du compartiment **Prestige**.",
+  "intermediaire": "Les deux ont démarré le **2 janvier 2023** en base **100** ; le BRVM 30 a remplacé le BRVM 10.",
+  "avance": "La composition est revue périodiquement ; un indice de sélection subit un effet de reconstitution.",
+  "exemple": "Un indice passé de 100 à 180 a gagné 80 % (hors dividendes).",
+  "image": "⭐ Une équipe des plus actifs et une équipe d'élite.",
+  "schema": "",
+  "question": {
+   "enonce": "Le BRVM 30 retient surtout les valeurs...",
+   "choix": [
+    "Les plus actives",
+    "Les plus anciennes",
+    "Les moins chères"
+   ],
+   "reponse": 0,
+   "explication": "Il est fondé sur l'activité."
+  }
+ },
+ {
+  "id": "M8L03",
+  "module": 8,
+  "titre": "Indices sectoriels",
+  "simple": "Sept secteurs : **Télécommunications, Services financiers, Consommation de base, Consommation discrétionnaire, Industriels, Énergie, Services publics**.",
+  "intermediaire": "La nouvelle famille sectorielle est en base 100 au 31 décembre 2024, publiée depuis janvier 2025.",
+  "avance": "La comparaison sectorielle guide l'allocation, mais certains secteurs comptent très peu de valeurs et sont donc concentrés.",
+  "exemple": "Au 30 novembre 2026, sur l'année, les Services publics progressaient fortement tandis que la Consommation discrétionnaire reculait (BOC).",
+  "image": "🧩 Le marché découpé par métiers.",
+  "schema": "",
+  "question": {
+   "enonce": "Combien d'indices sectoriels ?",
+   "choix": [
+    "3",
+    "7",
+    "20"
+   ],
+   "reponse": 1,
+   "explication": "Sept."
+  }
+ },
+ {
+  "id": "M8L04",
+  "module": 8,
+  "titre": "Évolution des indices",
+  "simple": "La variation en % = (valeur finale − valeur initiale) ÷ valeur initiale.",
+  "intermediaire": "Distinguez variation **du jour**, **annuelle** (depuis le 1er janvier) et sur plusieurs années.",
+  "avance": "Annualisez avec (V_f/V_i)^(1/années) − 1 et vérifiez la continuité des séries lors des changements de base.",
+  "exemple": "Du 12 au 26 novembre 2026 : 518,96 → 453,57, soit −12,6 %.",
+  "image": "🎢 Des montées et des descentes.",
+  "schema": "",
+  "question": {
+   "enonce": "De 200 à 190 points : variation ?",
+   "choix": [
+    "−5 %",
+    "−10 %",
+    "+5 %"
+   ],
+   "reponse": 0,
+   "explication": "−10/200 = −5 %."
+  }
+ },
+ {
+  "id": "M8L05",
+  "module": 8,
+  "titre": "Capitalisation, volumes et valeurs échangés",
+  "simple": "**Capitalisation** = cours × nombre de titres, additionné pour tout le marché. **Volume** = nombre de titres échangés ; **valeur échangée** = montant en FCFA.",
+  "intermediaire": "Au 30 novembre 2026, le BOC indiquait une capitalisation des actions d'environ **17 883 milliards FCFA** et des obligations d'environ **13 421 milliards FCFA**.",
+  "avance": "La liquidité s'apprécie par le taux de rotation (valeur échangée / capitalisation) et l'écart acheteur-vendeur, pas par le volume seul.",
+  "exemple": "2 000 titres échangés à 5 000 FCFA : valeur échangée 10 000 000 FCFA.",
+  "image": "🛍️ Nombre d'articles vendus contre chiffre de ventes.",
+  "schema": "",
+  "question": {
+   "enonce": "1 000 titres à 3 000 FCFA : valeur échangée ?",
+   "choix": [
+    "3 000",
+    "3 000 000",
+    "1 000"
+   ],
+   "reponse": 1,
+   "explication": "1 000 × 3 000."
+  }
+ },
+ {
+  "id": "M9L01",
+  "module": 9,
+  "titre": "Diversification",
+  "simple": "**Ne pas mettre tous ses œufs dans le même panier** : plusieurs entreprises, secteurs, pays et types de titres.",
+  "intermediaire": "La diversification réduit le risque propre à une société, pas le risque d'une baisse générale.",
+  "avance": "La variance d'un portefeuille, wᵀΣw, dépend des covariances : des titres très corrélés diversifient peu.",
+  "exemple": "500 000 FCFA sur une seule action qui perd 30 % : −150 000. Sur cinq lignes égales dont une perd 30 % : −30 000.",
+  "image": "🧺 Plusieurs paniers.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"Capital\" -> \"Banques\"; \"Capital\" -> \"Télécoms\"; \"Capital\" -> \"Agro-industrie\"; \"Capital\" -> \"Obligations\";}",
+  "question": {
+   "enonce": "La diversification supprime-t-elle tout risque ?",
+   "choix": [
+    "Oui",
+    "Non"
+   ],
+   "reponse": 1,
+   "explication": "Le risque de marché demeure."
+  }
+ },
+ {
+  "id": "M9L02",
+  "module": 9,
+  "titre": "Relation rendement-risque",
+  "simple": "En général, pour **espérer** gagner plus, il faut accepter **plus de risque**.",
+  "intermediaire": "Le risque se mesure souvent par la **volatilité** (l'ampleur des variations).",
+  "avance": "Ratio de Sharpe : (Rp − Rf)/σp. La volatilité ne capte ni l'illiquidité ni les queues de distribution.",
+  "exemple": "Obligation : 6 % prévus. Action : peut faire +25 % ou −20 %.",
+  "image": "⚖️ Vitesse et prudence.",
+  "schema": "",
+  "question": {
+   "enonce": "Un rendement élevé et sans risque est...",
+   "choix": [
+    "Courant",
+    "Très suspect"
+   ],
+   "reponse": 1,
+   "explication": "C'est un signal d'alerte typique des arnaques."
+  }
+ },
+ {
+  "id": "M9L03",
+  "module": 9,
+  "titre": "Horizon d'investissement",
+  "simple": "C'est la **durée** avant d'avoir besoin de l'argent. Plus elle est longue, plus on peut supporter les variations.",
+  "intermediaire": "Court terme (< 2 ans) : prudence. Long terme (> 5 ans) : la part d'actions peut être plus importante.",
+  "avance": "Allonger l'horizon ne garantit pas un gain ; il réduit la contrainte de vente forcée.",
+  "exemple": "Argent pour un mariage dans 8 mois : ne pas le placer en actions.",
+  "image": "🛣️ Un long voyage absorbe les nids-de-poule.",
+  "schema": "",
+  "question": {
+   "enonce": "Besoin de l'argent dans 6 mois : actions ?",
+   "choix": [
+    "Plutôt non",
+    "Oui, à 100 %"
+   ],
+   "reponse": 0,
+   "explication": "Le risque de devoir vendre à perte est trop fort."
+  }
+ },
+ {
+  "id": "M9L04",
+  "module": 9,
+  "titre": "Tolérance au risque",
+  "simple": "C'est votre capacité à **supporter une baisse** sans paniquer — financièrement et psychologiquement.",
+  "intermediaire": "Posez-vous la question : si mon portefeuille perd 20 %, que ferai-je ?",
+  "avance": "Distinguez capacité (patrimoine, revenus) et volonté de prendre du risque ; retenez la plus contraignante.",
+  "exemple": "1 000 000 FCFA qui devient 800 000 : supportable ou non ?",
+  "image": "🧘 Garder son calme.",
+  "schema": "",
+  "question": {
+   "enonce": "La tolérance au risque est...",
+   "choix": [
+    "La même pour tous",
+    "Personnelle"
+   ],
+   "reponse": 1,
+   "explication": "Elle dépend de chacun."
+  }
+ },
+ {
+  "id": "M9L05",
+  "module": 9,
+  "titre": "Allocation d'actifs",
+  "simple": "C'est la **répartition** entre liquidités, obligations et actions.",
+  "intermediaire": "Un profil prudent met plus d'obligations ; un profil dynamique plus d'actions. Aucune recette n'est universelle.",
+  "avance": "Rééquilibrez périodiquement pour revenir aux poids cibles, en tenant compte des frais.",
+  "exemple": "500 000 FCFA : 200 000 obligations, 250 000 actions, 50 000 liquidités (illustration).",
+  "image": "🍽️ Composer son assiette.",
+  "schema": "digraph{rankdir=TB; nodesep=0.15; \"Allocation\" -> \"Liquidités\"; \"Allocation\" -> \"Obligations\"; \"Allocation\" -> \"Actions\";}",
+  "question": {
+   "enonce": "L'allocation d'actifs désigne...",
+   "choix": [
+    "La répartition du capital",
+    "Le prix d'une action",
+    "Un impôt"
+   ],
+   "reponse": 0,
+   "explication": "Répartition entre classes d'actifs."
+  }
+ },
+ {
+  "id": "M9L06",
+  "module": 9,
+  "titre": "Gestion des pertes",
+  "simple": "Une perte se gère avec **calme** : vérifier si les raisons d'acheter sont toujours valables.",
+  "intermediaire": "Fixez à l'avance une règle (seuil de réexamen, taille maximale d'une ligne).",
+  "avance": "Évitez l'effet de disposition (vendre vite les gagnants, garder les perdants) et la moyenne à la baisse sans analyse nouvelle.",
+  "exemple": "Perte de 10 % : on relit les comptes avant d'agir.",
+  "image": "🩹 Soigner sans s'affoler.",
+  "schema": "",
+  "question": {
+   "enonce": "Face à une baisse, il faut d'abord...",
+   "choix": [
+    "Paniquer",
+    "Réanalyser"
+   ],
+   "reponse": 1,
+   "explication": "Les faits avant l'action."
+  }
+ },
+ {
+  "id": "M9L07",
+  "module": 9,
+  "titre": "Importance de la discipline",
+  "simple": "Suivre son **plan**, investir **régulièrement**, ne pas céder aux **rumeurs** ni à l'euphorie.",
+  "intermediaire": "Investir un montant fixe chaque mois lisse le prix moyen d'achat.",
+  "avance": "Un journal de décisions aide à repérer ses biais : excès de confiance, mimétisme, ancrage.",
+  "exemple": "25 000 FCFA par mois pendant 3 ans = 900 000 FCFA versés.",
+  "image": "🏃 La course de fond.",
+  "schema": "",
+  "question": {
+   "enonce": "Suivre la foule sans analyse est un biais de...",
+   "choix": [
+    "Mimétisme",
+    "Diversification"
+   ],
+   "reponse": 0,
+   "explication": "C'est le mimétisme."
+  }
+ }
+]

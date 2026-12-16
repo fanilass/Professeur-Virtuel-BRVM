@@ -1,1 +1,271 @@
-
+[
+ {
+  "id": "B01",
+  "module": 4,
+  "type": "calcul",
+  "enonce": "Une action coûte 5 000 FCFA et distribue 400 FCFA. Rendement en % ?",
+  "explication": "400 / 5 000 × 100 = 8 %.",
+  "choix": [],
+  "reponse": null,
+  "valeur": 8,
+  "tolerance": 0.01,
+  "unite": "%"
+ },
+ {
+  "id": "B02",
+  "module": 4,
+  "type": "calcul",
+  "enonce": "Action achetée 10 000 FCFA, elle vaut 12 000 FCFA. Plus-value par action ?",
+  "explication": "12 000 − 10 000 = 2 000 FCFA (+20 %).",
+  "choix": [],
+  "reponse": null,
+  "valeur": 2000,
+  "tolerance": 0.01,
+  "unite": "FCFA"
+ },
+ {
+  "id": "B03",
+  "module": 5,
+  "type": "calcul",
+  "enonce": "500 000 FCFA à 6 % pendant 3 ans, remboursement in fine. Total des coupons ?",
+  "explication": "500 000 × 6 % × 3 = 90 000 FCFA.",
+  "choix": [],
+  "reponse": null,
+  "valeur": 90000,
+  "tolerance": 0.01,
+  "unite": "FCFA"
+ },
+ {
+  "id": "B04",
+  "module": 7,
+  "type": "calcul",
+  "enonce": "Cours 7 500 FCFA, BPA 625 FCFA. PER ?",
+  "explication": "7 500 / 625 = 12.",
+  "choix": [],
+  "reponse": null,
+  "valeur": 12,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B05",
+  "module": 3,
+  "type": "calcul",
+  "enonce": "2 000 000 d'actions à 4 000 FCFA. Capitalisation en milliards FCFA ?",
+  "explication": "2 000 000 × 4 000 = 8 milliards.",
+  "choix": [],
+  "reponse": null,
+  "valeur": 8,
+  "tolerance": 0.01,
+  "unite": "milliards"
+ },
+ {
+  "id": "B06",
+  "module": 9,
+  "type": "calcul",
+  "enonce": "Portefeuille : 300 000 FCFA sur A, 100 000 FCFA sur B. Poids de A en % ?",
+  "explication": "300 000 / 400 000 = 75 %.",
+  "choix": [],
+  "reponse": null,
+  "valeur": 75,
+  "tolerance": 0.01,
+  "unite": "%"
+ },
+ {
+  "id": "B07",
+  "module": 8,
+  "type": "calcul",
+  "enonce": "Un indice passe de 400 à 430 points. Variation en % ?",
+  "explication": "30 / 400 = 7,5 %.",
+  "choix": [],
+  "reponse": null,
+  "valeur": 7.5,
+  "tolerance": 0.01,
+  "unite": "%"
+ },
+ {
+  "id": "B08",
+  "module": 2,
+  "type": "vf",
+  "enonce": "La BRVM est commune aux huit pays de l'UEMOA.",
+  "explication": "Vrai : c'est une bourse régionale.",
+  "choix": [
+   "Vrai",
+   "Faux"
+  ],
+  "reponse": 0,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B09",
+  "module": 2,
+  "type": "vf",
+  "enonce": "Le règlement-livraison à la BRVM se fait en J+7.",
+  "explication": "Faux : J+2 depuis le 4 décembre 2025.",
+  "choix": [
+   "Vrai",
+   "Faux"
+  ],
+  "reponse": 1,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B10",
+  "module": 5,
+  "type": "vf",
+  "enonce": "Un obligataire est copropriétaire de l'entreprise.",
+  "explication": "Faux : il est créancier.",
+  "choix": [
+   "Vrai",
+   "Faux"
+  ],
+  "reponse": 1,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B11",
+  "module": 6,
+  "type": "vf",
+  "enonce": "Un ordre à cours limité peut ne pas être exécuté.",
+  "explication": "Vrai : il faut une contrepartie au prix fixé.",
+  "choix": [
+   "Vrai",
+   "Faux"
+  ],
+  "reponse": 0,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B12",
+  "module": 1,
+  "type": "vf",
+  "enonce": "Sur le marché secondaire, l'argent va à l'entreprise émettrice.",
+  "explication": "Faux : il va au vendeur.",
+  "choix": [
+   "Vrai",
+   "Faux"
+  ],
+  "reponse": 1,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B13",
+  "module": 9,
+  "type": "vf",
+  "enonce": "La diversification élimine le risque de baisse générale du marché.",
+  "explication": "Faux : seul le risque spécifique se diversifie.",
+  "choix": [
+   "Vrai",
+   "Faux"
+  ],
+  "reponse": 1,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B14",
+  "module": 1,
+  "type": "qcm",
+  "enonce": "Que signifie investir ?",
+  "explication": "Placer avec un risque dans l'espoir d'un rendement.",
+  "choix": [
+   "Garder ses billets à la maison",
+   "Placer dans un actif risqué en espérant un rendement",
+   "Dépenser"
+  ],
+  "reponse": 1,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B15",
+  "module": 2,
+  "type": "qcm",
+  "enonce": "Quel organisme conserve les titres et assure le règlement ?",
+  "explication": "Le DC/BR.",
+  "choix": [
+   "DC/BR",
+   "UMOA-Titres",
+   "BCEAO"
+  ],
+  "reponse": 0,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B16",
+  "module": 6,
+  "type": "qcm",
+  "enonce": "Quel ordre privilégie la rapidité d'exécution ?",
+  "explication": "L'ordre au marché.",
+  "choix": [
+   "Au marché",
+   "À cours limité"
+  ],
+  "reponse": 0,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B17",
+  "module": 7,
+  "type": "qcm",
+  "enonce": "Un PER élevé peut refléter...",
+  "explication": "Des attentes de croissance (ou une survalorisation).",
+  "choix": [
+   "De fortes attentes de croissance",
+   "Une dette nulle",
+   "Un dividende garanti"
+  ],
+  "reponse": 0,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B18",
+  "module": 8,
+  "type": "qcm",
+  "enonce": "Quel indice couvre toutes les actions cotées ?",
+  "explication": "Le BRVM Composite.",
+  "choix": [
+   "BRVM 30",
+   "BRVM Prestige",
+   "BRVM Composite"
+  ],
+  "reponse": 2,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ },
+ {
+  "id": "B19",
+  "module": 3,
+  "type": "qcm",
+  "enonce": "Le payout ratio est le rapport entre...",
+  "explication": "Dividende et bénéfice par action.",
+  "choix": [
+   "Dividende et bénéfice",
+   "Cours et bénéfice",
+   "Dette et capital"
+  ],
+  "reponse": 0,
+  "valeur": null,
+  "tolerance": 0.01,
+  "unite": ""
+ }
+]

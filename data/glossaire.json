@@ -1,0 +1,344 @@
+[
+ {
+  "id": "G01",
+  "terme": "Action",
+  "definition": "Titre représentant une part du capital d'une société.",
+  "debutant": "Un petit morceau d'entreprise qui vous appartient.",
+  "avance": "Droit résiduel sur les flux et l'actif net.",
+  "exemple": "5 actions à 8 000 FCFA = 40 000 FCFA investis.",
+  "image": "🍰",
+  "question": {
+   "enonce": "Une action est...",
+   "choix": [
+    "Une part de propriété",
+    "Un prêt"
+   ],
+   "reponse": 0,
+   "explication": "Elle confère la propriété d'une fraction du capital."
+  }
+ },
+ {
+  "id": "G02",
+  "terme": "Obligation",
+  "definition": "Titre de créance émis par un État ou une entreprise.",
+  "debutant": "Vous prêtez, on vous paie des intérêts et on vous rembourse.",
+  "avance": "Flux contractuels exposés au risque de taux, de crédit et de liquidité.",
+  "exemple": "10 obligations de 10 000 FCFA à 6 % = 6 000 FCFA d'intérêts par an.",
+  "image": "🤝",
+  "question": {
+   "enonce": "Une obligation est...",
+   "choix": [
+    "Une part de propriété",
+    "Un prêt"
+   ],
+   "reponse": 1,
+   "explication": "C'est une dette de l'émetteur."
+  }
+ },
+ {
+  "id": "G03",
+  "terme": "Dividende",
+  "definition": "Part du bénéfice distribuée aux actionnaires.",
+  "debutant": "La récolte partagée entre les copropriétaires.",
+  "avance": "Flux discrétionnaire décidé en AG ; le cours s'ajuste au détachement.",
+  "exemple": "30 actions × 200 FCFA = 6 000 FCFA.",
+  "image": "🧺",
+  "question": {
+   "enonce": "Le dividende est-il garanti ?",
+   "choix": [
+    "Oui",
+    "Non"
+   ],
+   "reponse": 1,
+   "explication": "Il dépend des résultats et de l'AG."
+  }
+ },
+ {
+  "id": "G04",
+  "terme": "Plus-value",
+  "definition": "Gain lorsque le prix de vente dépasse le prix d'achat.",
+  "debutant": "Vendre plus cher qu'on a acheté.",
+  "avance": "Latente tant que le titre n'est pas cédé, réalisée à la vente.",
+  "exemple": "Achat 4 000, vente 4 500 : +500 FCFA.",
+  "image": "📈",
+  "question": {
+   "enonce": "Achat 2 000, vente 2 600 :",
+   "choix": [
+    "+600",
+    "−600"
+   ],
+   "reponse": 0,
+   "explication": "2 600 − 2 000."
+  }
+ },
+ {
+  "id": "G05",
+  "terme": "Moins-value",
+  "definition": "Perte lorsque le prix de vente est inférieur au prix d'achat.",
+  "debutant": "Vendre moins cher qu'on a acheté.",
+  "avance": "Les frais aggravent la moins-value nette.",
+  "exemple": "Achat 4 000, vente 3 500 : −500 FCFA.",
+  "image": "📉",
+  "question": {
+   "enonce": "Achat 3 000, vente 2 700 :",
+   "choix": [
+    "+300",
+    "−300"
+   ],
+   "reponse": 1,
+   "explication": "Perte de 300 FCFA."
+  }
+ },
+ {
+  "id": "G06",
+  "terme": "Rendement",
+  "definition": "Revenu ou gain rapporté au capital investi.",
+  "debutant": "Ce que rapporte 100 FCFA placés.",
+  "avance": "Distinguer rendement courant, total, net, réel et annualisé.",
+  "exemple": "8 000 FCFA gagnés sur 100 000 = 8 %.",
+  "image": "🎯",
+  "question": {
+   "enonce": "5 000 gagnés sur 50 000 :",
+   "choix": [
+    "5 %",
+    "10 %"
+   ],
+   "reponse": 1,
+   "explication": "5 000 / 50 000."
+  }
+ },
+ {
+  "id": "G07",
+  "terme": "Capitalisation boursière",
+  "definition": "Valeur de marché de toutes les actions d'une société.",
+  "debutant": "Le prix de toute l'entreprise selon la bourse.",
+  "avance": "Cours × nombre d'actions ; la capitalisation flottante exclut les blocs stables.",
+  "exemple": "10 000 000 d'actions × 3 000 FCFA = 30 milliards FCFA.",
+  "image": "🏢",
+  "question": {
+   "enonce": "1 000 000 d'actions à 500 FCFA :",
+   "choix": [
+    "500 millions",
+    "5 millions"
+   ],
+   "reponse": 0,
+   "explication": "Produit du cours par le nombre."
+  }
+ },
+ {
+  "id": "G08",
+  "terme": "Cours de bourse",
+  "definition": "Prix d'un titre sur le marché.",
+  "debutant": "Le prix du moment.",
+  "avance": "Dernier prix traité ou cours de fixing ; différent de la valeur intrinsèque.",
+  "exemple": "Le titre passe de 2 000 à 2 100 FCFA : +5 %.",
+  "image": "🏷️",
+  "question": {
+   "enonce": "Le cours est fixé par...",
+   "choix": [
+    "L'offre et la demande",
+    "Un tirage au sort"
+   ],
+   "reponse": 0,
+   "explication": "Confrontation des ordres."
+  }
+ },
+ {
+  "id": "G09",
+  "terme": "Volume échangé",
+  "definition": "Nombre de titres négociés sur une période.",
+  "debutant": "Combien de titres ont changé de main.",
+  "avance": "À lire avec la valeur échangée et le nombre de transactions.",
+  "exemple": "1 200 titres échangés dans la séance.",
+  "image": "📊",
+  "question": {
+   "enonce": "Le volume mesure...",
+   "choix": [
+    "Le nombre de titres échangés",
+    "Le bénéfice"
+   ],
+   "reponse": 0,
+   "explication": "C'est une quantité."
+  }
+ },
+ {
+  "id": "G10",
+  "terme": "Liquidité",
+  "definition": "Facilité à acheter ou vendre sans bouger fortement le prix.",
+  "debutant": "Trouver vite un acheteur à un prix correct.",
+  "avance": "Écart acheteur-vendeur, profondeur du carnet, rotation.",
+  "exemple": "Vendre 50 titres en une séance (liquide) contre attendre plusieurs jours (peu liquide).",
+  "image": "💧",
+  "question": {
+   "enonce": "Un titre peu liquide est...",
+   "choix": [
+    "Facile à vendre",
+    "Difficile à vendre"
+   ],
+   "reponse": 1,
+   "explication": "Peu de contreparties."
+  }
+ },
+ {
+  "id": "G11",
+  "terme": "Portefeuille",
+  "definition": "Ensemble des placements d'un investisseur.",
+  "debutant": "Le panier de tous vos titres.",
+  "avance": "Vecteur de pondérations dont on étudie rendement et risque.",
+  "exemple": "200 000 en actions + 100 000 en obligations = 300 000 FCFA.",
+  "image": "💼",
+  "question": {
+   "enonce": "Un portefeuille est...",
+   "choix": [
+    "L'ensemble des placements",
+    "Un seul dividende"
+   ],
+   "reponse": 0,
+   "explication": "Tous vos actifs financiers."
+  }
+ },
+ {
+  "id": "G12",
+  "terme": "IPO",
+  "definition": "Première offre d'actions au public avant la cotation.",
+  "debutant": "L'entrée en bourse.",
+  "avance": "Primaire (actions nouvelles) ou cession d'actions existantes.",
+  "exemple": "Souscrire 20 actions à 5 000 = 100 000 FCFA.",
+  "image": "🚀",
+  "question": {
+   "enonce": "IPO désigne...",
+   "choix": [
+    "Une introduction en bourse",
+    "Un impôt"
+   ],
+   "reponse": 0,
+   "explication": "Initial Public Offering."
+  }
+ },
+ {
+  "id": "G13",
+  "terme": "SGI",
+  "definition": "Société de Gestion et d'Intermédiation agréée.",
+  "debutant": "Votre courtier.",
+  "avance": "Négociateur et teneur de compte, supervisé par l'AMF-UMOA.",
+  "exemple": "Vous ordonnez l'achat de 10 titres à votre SGI.",
+  "image": "🚪",
+  "question": {
+   "enonce": "La SGI...",
+   "choix": [
+    "Transmet vos ordres",
+    "Imprime la monnaie"
+   ],
+   "reponse": 0,
+   "explication": "Intermédiaire agréé."
+  }
+ },
+ {
+  "id": "G14",
+  "terme": "Indice boursier",
+  "definition": "Mesure synthétique de l'évolution d'un panier de titres.",
+  "debutant": "Le thermomètre du marché.",
+  "avance": "Pondération par capitalisation, ajustée des opérations sur titres.",
+  "exemple": "Indice de 300 à 315 : +5 %.",
+  "image": "🌡️",
+  "question": {
+   "enonce": "Un indice résume...",
+   "choix": [
+    "L'évolution d'un groupe de titres",
+    "Un salaire"
+   ],
+   "reponse": 0,
+   "explication": "Un panier de valeurs."
+  }
+ },
+ {
+  "id": "G15",
+  "terme": "PER",
+  "definition": "Price Earnings Ratio : cours divisé par le bénéfice par action.",
+  "debutant": "Combien de fois le bénéfice annuel on paie.",
+  "avance": "Dépend du coût du capital et de la croissance anticipée.",
+  "exemple": "Cours 6 000, BPA 600 : PER 10.",
+  "image": "⏳",
+  "question": {
+   "enonce": "Cours 4 000, BPA 500 :",
+   "choix": [
+    "8",
+    "20"
+   ],
+   "reponse": 0,
+   "explication": "4 000 / 500."
+  }
+ },
+ {
+  "id": "G16",
+  "terme": "Payout ratio",
+  "definition": "Part du bénéfice distribuée en dividendes.",
+  "debutant": "Sur 100 FCFA de bénéfice, combien sont distribués.",
+  "avance": "DPA / BPA ; (1 − payout) est le taux de rétention.",
+  "exemple": "BPA 1 000, dividende 600 : payout 60 %.",
+  "image": "🍕",
+  "question": {
+   "enonce": "BPA 800, dividende 400 :",
+   "choix": [
+    "50 %",
+    "200 %"
+   ],
+   "reponse": 0,
+   "explication": "400 / 800."
+  }
+ },
+ {
+  "id": "G17",
+  "terme": "Coupon",
+  "definition": "Intérêt versé par une obligation.",
+  "debutant": "Le loyer de votre argent prêté.",
+  "avance": "Nominal restant × taux × fraction d'année.",
+  "exemple": "10 000 × 6 % = 600 FCFA par an.",
+  "image": "🎟️",
+  "question": {
+   "enonce": "10 000 à 5 % : coupon annuel ?",
+   "choix": [
+    "500",
+    "5 000"
+   ],
+   "reponse": 0,
+   "explication": "10 000 × 5 %."
+  }
+ },
+ {
+  "id": "G18",
+  "terme": "Ordre d'achat",
+  "definition": "Instruction d'acheter un titre.",
+  "debutant": "Vous demandez à la SGI d'acheter.",
+  "avance": "Spécifie quantité, type, limite et validité.",
+  "exemple": "Acheter 10 titres à 2 500 maximum : 25 000 FCFA hors frais.",
+  "image": "🛒",
+  "question": {
+   "enonce": "La limite d'un ordre d'achat est...",
+   "choix": [
+    "Le prix maximal",
+    "Le prix minimal"
+   ],
+   "reponse": 0,
+   "explication": "On ne paiera pas plus."
+  }
+ },
+ {
+  "id": "G19",
+  "terme": "Ordre de vente",
+  "definition": "Instruction de vendre un titre.",
+  "debutant": "Vous demandez à la SGI de vendre.",
+  "avance": "La limite est un prix plancher ; l'exécution n'est pas assurée.",
+  "exemple": "Vendre 10 titres à 3 000 minimum : 30 000 FCFA hors frais.",
+  "image": "🏷️",
+  "question": {
+   "enonce": "La limite d'un ordre de vente est...",
+   "choix": [
+    "Le prix maximal",
+    "Le prix minimal"
+   ],
+   "reponse": 1,
+   "explication": "On ne vendra pas moins cher."
+  }
+ }
+]

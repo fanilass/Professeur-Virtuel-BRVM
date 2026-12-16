@@ -1,0 +1,50 @@
+[
+ {
+  "id": "C1",
+  "titre": "Débuter avec 100 000 FCFA",
+  "situation": "Mariam, salariée, dispose de 100 000 FCFA qu'elle n'utilisera pas avant 5 ans. Sa réserve de précaution est déjà constituée. Avec 1,5 % de frais (hypothèse), quel montant maximal de titres peut-elle acheter (en FCFA) ?",
+  "valeur": 98522,
+  "tolerance": 5,
+  "correction": "**Étapes :** 1) définir l'objectif ; 2) choisir une SGI agréée et comparer les frais et le minimum exigé ; 3) montant de titres = 100 000 ÷ 1,015 = **98 522 FCFA** ; 4) privilégier une ou deux valeurs solides et liquides, ou un fonds (OPCVM) pour diversifier à petit budget ; 5) investir ensuite régulièrement."
+ },
+ {
+  "id": "C2",
+  "titre": "Rendement d'un dividende",
+  "situation": "Une action coûte 5 000 FCFA et distribue 400 FCFA de dividende. Quel est son rendement (%) ?",
+  "valeur": 8,
+  "tolerance": 0.01,
+  "correction": "Rendement = 400 ÷ 5 000 × 100 = **8 %**. Questions à se poser : dividende brut ou net ? récurrent ou exceptionnel ? bénéfices stables ?"
+ },
+ {
+  "id": "C3",
+  "titre": "Calculer une plus-value",
+  "situation": "Une action achetée 10 000 FCFA vaut désormais 12 000 FCFA. Quelle est la plus-value latente par action (FCFA) ?",
+  "valeur": 2000,
+  "tolerance": 0.5,
+  "correction": "12 000 − 10 000 = **2 000 FCFA**, soit **+20 %**. Elle est *latente* tant que vous n'avez pas vendu ; les frais la réduiront."
+ },
+ {
+  "id": "C4",
+  "titre": "Comparer deux sociétés (fictives)",
+  "situation": "Société ALPHA : cours 6 000, BPA 750, dividende 450. Société BÊTA : cours 6 000, BPA 400, dividende 360. Quel est le PER d'ALPHA ?",
+  "valeur": 8,
+  "tolerance": 0.01,
+  "correction": "| | ALPHA | BÊTA |\n|---|---|---|\n| PER | **8** | 15 |\n| Rendement | 7,5 % | 6 % |\n| Payout | 60 % | 90 % |\n\nALPHA est moins chère rapportée au bénéfice et garde une marge de sécurité sur son dividende. Il reste à comparer dette, croissance, secteur et liquidité : un PER seul ne suffit pas."
+ },
+ {
+  "id": "C5",
+  "titre": "Répartir 500 000 FCFA",
+  "situation": "Profil équilibré : 40 % obligations, 50 % actions (en 4 lignes égales), 10 % liquidités. Quel montant va à chaque ligne d'action (FCFA) ?",
+  "valeur": 62500,
+  "tolerance": 0.5,
+  "correction": "Actions = 500 000 × 50 % = 250 000 ; par ligne : **62 500 FCFA**. Obligations 200 000, liquidités 50 000. Ce n'est qu'une illustration : la répartition dépend de votre horizon et de votre tolérance au risque."
+ },
+ {
+  "id": "C6",
+  "titre": "Lire la correction de novembre 2026",
+  "situation": "Le BRVM Composite est passé de 518,96 à 453,57 points entre le 12 et le 26 novembre 2026. Quelle hausse (%) faut-il pour revenir à 518,96 ?",
+  "valeur": 14.42,
+  "tolerance": 0.1,
+  "correction": "518,96 ÷ 453,57 − 1 = **14,42 %**, alors que la baisse était de 12,6 %. Leçon : une perte exige un gain plus grand pour être effacée, et même après une forte hausse un marché peut se retourner vite. (Chiffres : Agence Ecofin, 27/11/2026.)"
+ }
+]
