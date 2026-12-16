@@ -1,1 +1,21 @@
+[theme]
+primaryColor = "#0B4F8A"
+baseRadius = "large"
 
+[theme.light]
+primaryColor = "#0B4F8A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F6FB"
+textColor = "#102A43"
+
+[theme.dark]
+primaryColor = "#3D8BCB"
+backgroundColor = "#0F1722"
+secondaryBackgroundColor = "#1A2635"
+textColor = "#E6EDF5"
+
+[server]
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false
