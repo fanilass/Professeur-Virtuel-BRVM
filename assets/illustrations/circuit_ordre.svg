@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" font-family="Arial, sans-serif">
+<rect width="800" height="190" rx="16" fill="#F1F6FB"/>
+<text x="20" y="30" font-size="18" font-weight="bold" fill="#0B4F8A">Le voyage d'un ordre de bourse</text>
+<g fill="#0B4F8A"><rect x="20" y="60" width="150" height="60" rx="12"/><rect x="225" y="60" width="150" height="60" rx="12"/><rect x="430" y="60" width="150" height="60" rx="12"/><rect x="635" y="60" width="145" height="60" rx="12"/></g>
+<g fill="#fff" font-size="18" text-anchor="middle"><text x="95" y="96">Vous</text><text x="300" y="96">SGI</text><text x="505" y="96">BRVM</text><text x="707" y="96">DC/BR</text></g>
+<g stroke="#12875A" stroke-width="4"><path d="M172 90h45M377 90h45M582 90h45"/></g>
+<g fill="#12875A"><path d="M224 90l-12-7v14zM429 90l-12-7v14zM634 90l-12-7v14z"/></g>
+<g font-size="13" fill="#102A43" text-anchor="middle"><text x="95" y="145">donnez l'ordre</text><text x="300" y="145">contrôle et transmet</text><text x="505" y="145">confronte et exécute</text><text x="707" y="145">règle et livre (J+2)</text></g>
+<text x="400" y="175" font-size="13" fill="#5C6B7A" text-anchor="middle">Supervision : AMF-UMOA</text>
+</svg>

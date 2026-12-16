@@ -1,1 +1,15 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Arial, sans-serif">
+<rect width="800" height="260" rx="16" fill="#F1F6FB"/>
+<text x="20" y="32" font-size="18" font-weight="bold" fill="#0B4F8A">Marché primaire : le titre est neuf</text>
+<g fill="#0B4F8A"><rect x="20" y="50" width="220" height="56" rx="12"/><rect x="560" y="50" width="220" height="56" rx="12"/></g>
+<g fill="#fff" font-size="17" text-anchor="middle"><text x="130" y="84">Entreprise / État</text><text x="670" y="84">Investisseur A</text></g>
+<g stroke="#12875A" stroke-width="4" fill="none"><path d="M245 66H552M555 92H248"/></g>
+<g fill="#12875A"><path d="M560 66l-14-7v14zM240 92l14-7v14z"/></g>
+<g font-size="14" fill="#102A43" text-anchor="middle"><text x="400" y="60">titres nouveaux</text><text x="400" y="112">argent → émetteur</text></g>
+<text x="20" y="160" font-size="18" font-weight="bold" fill="#12875A">Marché secondaire : le titre change de mains</text>
+<g fill="#12875A"><rect x="20" y="180" width="220" height="56" rx="12"/><rect x="560" y="180" width="220" height="56" rx="12"/></g>
+<g fill="#fff" font-size="17" text-anchor="middle"><text x="130" y="214">Investisseur A</text><text x="670" y="214">Investisseur B</text></g>
+<g stroke="#0B4F8A" stroke-width="4" fill="none"><path d="M245 196H552M555 222H248"/></g>
+<g fill="#0B4F8A"><path d="M560 196l-14-7v14zM240 222l14-7v14z"/></g>
+<g font-size="14" fill="#102A43" text-anchor="middle"><text x="400" y="190">titres (via SGI et BRVM)</text><text x="400" y="242">argent → vendeur</text></g>
+</svg>
